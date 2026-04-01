@@ -1,130 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Claims and Coverage Concierge</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-  <style>
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: #eef3f8;
-      color: #1f2933;
-      margin: 0;
-      padding: 50px 20px;
-      max-width: 900px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-
-    h1 {
-      font-size: 38px;
-      margin-bottom: 8px;
-    }
-
-    h2 {
-      margin-top: 32px;
-      color: #0b4f6c;
-    }
-
-    p {
-      line-height: 1.6;
-      font-size: 16px;
-    }
-
-    .subtitle {
-      font-size: 18px;
-      color: #4b5563;
-      margin-bottom: 24px;
-    }
-
-    .box {
-      background: #ffffff;
-      padding: 28px;
-      margin-top: 28px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
-    }
-
-    .contact-box {
-      background: #0b4f6c;
-      color: #ffffff;
-      padding: 32px;
-      margin-top: 40px;
-      border-radius: 12px;
-    }
-
-    .contact-box a {
-      color: #ffffff;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    footer {
-      margin-top: 48px;
-      font-size: 14px;
-      color: #6b7280;
-      text-align: center;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Information</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .contact-container {
+            display: flex;
+            align-items: center;
+            margin: 20px;
+        }
+        .contact-container img {
+            max-width: 100px;
+            margin-right: 20px;
+        }
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+        }
+        @media (max-width: 600px) {
+            .contact-container {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+            .contact-container img {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
 </head>
-
 <body>
-
-  <h1>Claims and Coverage Concierge</h1>
-  <p class="subtitle">
-    Medical bill and insurance coverage support for individuals and families
-  </p>
-
-  <h2>We help you understand, challenge, and resolve medical bills when insurance doesn't.</h2>
-  <p>Expert help navigating insurance denials and medical bills.</p>
-
-  <div class="box">
-    <h2>What We Help With</h2>
-    <ul>
-      <li>Understanding medical bills and insurance explanations (EOBs)</li>
-      <li>Identifying incorrect or appealable insurance denials</li>
-      <li>Clarifying insurance responsibility vs. patient responsibility</li>
-      <li>Appeal strategy and step‑by‑step guidance</li>
-      <li>Helping resolve unfair medical charges</li>
-    </ul>
-  </div>
-
-  <div class="box">
-    <h2>How It Works</h2>
-    <ol>
-      <li>You share your medical bill and insurance EOB</li>
-      <li>We review everything and explain it in plain language</li>
-      <li>You receive clear next steps and guidance</li>
-    </ol>
-  </div>
-
-  <div class="box">
-    <h2>Why Trust Us</h2>
-    <p>
-      With over six years of experience working directly with healthcare systems and insurance payers,
-      we understand how claims are processed, denied, and overturned.
-    </p>
-    <p>
-      We apply real payer‑side experience to help patients navigate a system that wasn't built for them — calmly, clearly, and honestly.
-    </p>
-  </div>
-
-  <div class="contact-box">
-    <h2>Get Support</h2>
-    <p>
-      If you've received a medical bill or insurance denial you don't understand, help is available.
-    </p>
-    <p>
-      <strong>Marty Horan</strong><br>
-      Claims and Coverage Concierge<br>
-      📧 <a href="mailto:majhoran@gmail.com">majhoran@gmail.com</a>
-    </p>
-  </div>
-
-  <footer>
-    Claims and Coverage Concierge provides non‑legal, non‑medical advocacy and education only.
-  </footer>
-
+    <div class="contact-container">
+        <img src="marty-headshot.jpg" alt="Marty's Headshot">
+        <div class="contact-details">
+            <h2>Contact Information</h2>
+            <p><strong>Name:</strong> Marty</p>
+            <p><strong>Email:</strong> marty@example.com</p>
+            <p><strong>Phone:</strong> (123) 456-7890</p>
+        </div>
+    </div>
 </body>
 </html>
