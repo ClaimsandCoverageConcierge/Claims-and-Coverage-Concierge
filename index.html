@@ -3,47 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Information</title>
+    <title>Claims and Coverage Concierge</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-        }
-        .contact-container {
-            display: flex;
-            align-items: center;
-            margin: 20px;
-        }
-        .contact-container img {
-            max-width: 100px;
-            margin-right: 20px;
-        }
-        .contact-details {
-            display: flex;
-            flex-direction: column;
-        }
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        .container { max-width: 1200px; margin: auto; padding: 20px; }
+        .flex { display: flex; align-items: center; }
+        .flex img { max-width: 100px; margin-right: 20px; }
+
         @media (max-width: 600px) {
-            .contact-container {
-                flex-direction: column;
-                align-items: flex-start;
-            }
-            .contact-container img {
-                margin-right: 0;
-                margin-bottom: 10px;
-            }
+            .flex { flex-direction: column; align-items: flex-start; }
+            .flex img { margin: 0 0 10px 0; }
         }
     </style>
 </head>
 <body>
-    <div class="contact-container">
-        <img src="marty-headshot.jpg" alt="Marty's Headshot">
-        <div class="contact-details">
-            <h2>Contact Information</h2>
-            <p><strong>Name:</strong> Marty</p>
-            <p><strong>Email:</strong> marty@example.com</p>
-            <p><strong>Phone:</strong> (123) 456-7890</p>
-        </div>
+    <div class="container">
+        <section id="what-we-help-with">
+            <h2>What We Help With</h2>
+            <p>Description of services...</p>
+        </section>
+        <section id="how-it-works">
+            <h2>How It Works</h2>
+            <p>Explanation of the process...</p>
+        </section>
+        <section id="why-trust-us">
+            <h2>Why Trust Us</h2>
+            <p>Reasons to trust...</p>
+        </section>
+        <section id="get-support">
+            <h2>Get Support</h2>
+            <div class="flex">
+                <img src="path/to/headshot.jpg" alt="Headshot">
+                <div>
+                    <p>Contact Info</p>
+                    <p>Email: support@example.com</p>
+                </div>
+            </div>
+        </section>
     </div>
 </body>
 </html>
